@@ -1,0 +1,9 @@
+project: savantenvs/libcimbar
+target: fuzz_decode_nodeskew
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_decode_nodeskew/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_decode_nodeskew
+    libfuzzer: true
+    timeout: 10

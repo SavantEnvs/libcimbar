@@ -1,0 +1,9 @@
+project: savantenvs/libcimbar
+target: fuzz_scan_extract_decode
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_scan_extract_decode/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_scan_extract_decode
+    libfuzzer: true
+    timeout: 10

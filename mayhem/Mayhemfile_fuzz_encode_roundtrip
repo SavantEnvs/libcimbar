@@ -1,0 +1,9 @@
+project: savantenvs/libcimbar
+target: fuzz_encode_roundtrip
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_encode_roundtrip/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_encode_roundtrip
+    libfuzzer: true
+    timeout: 10
